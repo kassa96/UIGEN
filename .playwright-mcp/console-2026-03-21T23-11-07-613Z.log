@@ -1,0 +1,188 @@
+[     146ms] [ERROR] ./src/app/page.tsx:7:21
+Ecmascript file had an error
+   5 | import { redirect } from "next/navigation";
+   6 |
+>  7 | const MainContent = dynamic(
+     |                     ^^^^^^^^
+>  8 |   () => import("./main-content").then((m) => m.MainContent),
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  9 |   { ssr: false }
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 10 | );
+     | ^^
+  11 |
+  12 | export default async function Home() {
+  13 |   const user = await getUser();
+
+`ssr: false` is not allowed with `next/dynamic` in Server Components. Please move it into a Client Component. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[    3376ms] [ERROR] ./src/app/page.tsx:7:21
+Ecmascript file had an error
+   5 | import { redirect } from "next/navigation";
+   6 |
+>  7 | const MainContent = dynamic(
+     |                     ^^^^^^^^
+>  8 |   () => import("./main-content").then((m) => m.MainContent),
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  9 |   { ssr: false }
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 10 | );
+     | ^^
+  11 |
+  12 | export default async function Home() {
+  13 |   const user = await getUser();
+
+`ssr: false` is not allowed with `next/dynamic` in Server Components. Please move it into a Client Component. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[    3759ms] [ERROR] ./src/app/page.tsx:7:21
+Ecmascript file had an error
+   5 | import { redirect } from "next/navigation";
+   6 |
+>  7 | const MainContent = dynamic(
+     |                     ^^^^^^^^
+>  8 |   () => import("./main-content").then((m) => m.MainContent),
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  9 |   { ssr: false }
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 10 | );
+     | ^^
+  11 |
+  12 | export default async function Home() {
+  13 |   const user = await getUser();
+
+`ssr: false` is not allowed with `next/dynamic` in Server Components. Please move it into a Client Component. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[    4400ms] [ERROR] ./src/app/page.tsx:7:21
+Ecmascript file had an error
+   5 | import { redirect } from "next/navigation";
+   6 |
+>  7 | const MainContent = dynamic(
+     |                     ^^^^^^^^
+>  8 |   () => import("./main-content").then((m) => m.MainContent),
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  9 |   { ssr: false }
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 10 | );
+     | ^^
+  11 |
+  12 | export default async function Home() {
+  13 |   const user = await getUser();
+
+`ssr: false` is not allowed with `next/dynamic` in Server Components. Please move it into a Client Component. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[    4907ms] [ERROR] ./src/app/page.tsx:7:21
+Ecmascript file had an error
+   5 | import { redirect } from "next/navigation";
+   6 |
+>  7 | const MainContent = dynamic(
+     |                     ^^^^^^^^
+>  8 |   () => import("./main-content").then((m) => m.MainContent),
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  9 |   { ssr: false }
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 10 | );
+     | ^^
+  11 |
+  12 | export default async function Home() {
+  13 |   const user = await getUser();
+
+`ssr: false` is not allowed with `next/dynamic` in Server Components. Please move it into a Client Component. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[    4931ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[    5510ms] Error: ./src/app/page.tsx:7:21
+Ecmascript file had an error
+   5 | import { redirect } from "next/navigation";
+   6 |
+>  7 | const MainContent = dynamic(
+     |                     ^^^^^^^^
+>  8 |   () => import("./main-content").then((m) => m.MainContent),
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  9 |   { ssr: false }
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 10 | );
+     | ^^
+  11 |
+  12 | export default async function Home() {
+  13 |   const user = await getUser();
+
+`ssr: false` is not allowed with `next/dynamic` in Server Components. Please move it into a Client Component.
+
+
+    at <unknown> (Error: ./src/app/page.tsx:7:21)
+    at Object.getCompilationErrors (file:///home/diallo/github/claude-certification/uigen/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:775:59)
+    at DevBundlerService.getCompilationError (file:///home/diallo/github/claude-certification/uigen/node_modules/next/dist/server/lib/dev-bundler-service.js:39:55)
+    at DevServer.getCompilationError (file:///home/diallo/github/claude-certification/uigen/node_modules/next/dist/server/dev/next-dev-server.js:721:42)
+    at DevServer.findPageComponents (file:///home/diallo/github/claude-certification/uigen/node_modules/next/dist/server/dev/next-dev-server.js:691:43)
+    at async DevServer.renderErrorToResponseImpl (file:///home/diallo/github/claude-certification/uigen/node_modules/next/dist/server/base-server.js:1687:26)
+[    5511ms] [ERROR] ./src/app/page.tsx:7:21
+Ecmascript file had an error
+   5 | import { redirect } from "next/navigation";
+   6 |
+>  7 | const MainContent = dynamic(
+     |                     ^^^^^^^^
+>  8 |   () => import("./main-content").then((m) => m.MainContent),
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  9 |   { ssr: false }
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 10 | );
+     | ^^
+  11 |
+  12 | export default async function Home() {
+  13 |   const user = await getUser();
+
+`ssr: false` is not allowed with `next/dynamic` in Server Components. Please move it into a Client Component. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_5b402162._.js:1747
+[    5793ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/favicon.ico:0
+[    5799ms] [ERROR] ./src/app/page.tsx:7:21
+Ecmascript file had an error
+   5 | import { redirect } from "next/navigation";
+   6 |
+>  7 | const MainContent = dynamic(
+     |                     ^^^^^^^^
+>  8 |   () => import("./main-content").then((m) => m.MainContent),
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  9 |   { ssr: false }
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 10 | );
+     | ^^
+  11 |
+  12 | export default async function Home() {
+  13 |   const user = await getUser();
+
+`ssr: false` is not allowed with `next/dynamic` in Server Components. Please move it into a Client Component. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_5b402162._.js:1747
+[    5991ms] [ERROR] ./src/app/page.tsx:7:21
+Ecmascript file had an error
+   5 | import { redirect } from "next/navigation";
+   6 |
+>  7 | const MainContent = dynamic(
+     |                     ^^^^^^^^
+>  8 |   () => import("./main-content").then((m) => m.MainContent),
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  9 |   { ssr: false }
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 10 | );
+     | ^^
+  11 |
+  12 | export default async function Home() {
+  13 |   const user = await getUser();
+
+`ssr: false` is not allowed with `next/dynamic` in Server Components. Please move it into a Client Component. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_5b402162._.js:1747
+[   15351ms] [ERROR] ./src/app/page.tsx:7:21
+Ecmascript file had an error
+   5 | import { redirect } from "next/navigation";
+   6 |
+>  7 | const MainContent = dynamic(
+     |                     ^^^^^^^^
+>  8 |   () => import("./main-content").then((m) => m.MainContent),
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  9 |   { ssr: false }
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 10 | );
+     | ^^
+  11 |
+  12 | export default async function Home() {
+  13 |   const user = await getUser();
+
+`ssr: false` is not allowed with `next/dynamic` in Server Components. Please move it into a Client Component. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_5b402162._.js:1747
+[   21013ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[   21525ms] ReferenceError: MainContent is not defined
+    at Home (about://React/Server/file:///home/diallo/github/claude-certification/uigen/.next/server/chunks/ssr/%5Broot-of-the-server%5D__eba4cd28._.js?8:8607:264)
+    at resolveErrorDev (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_5150ccfd._.js:4306:48)
+    at processFullStringRow (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_5150ccfd._.js:4554:29)
+    at processFullBinaryRow (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_5150ccfd._.js:4513:9)
+    at processBinaryChunk (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_5150ccfd._.js:4622:98)
+    at progress (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_5150ccfd._.js:4790:25)

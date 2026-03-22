@@ -1,0 +1,77 @@
+   ▲ Next.js 15.5.14 (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.76:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ○ Compiling middleware ...
+ ✓ Compiled middleware in 779ms
+ ✓ Ready in 3.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 22.9s
+ GET / 200 in 21155ms
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 1845ms
+ GET /favicon.ico?favicon.0b3bf435.ico 200 in 2292ms
+ ✓ Compiled in 835ms
+ ⨯ ./src/app/page.tsx:7:21
+Ecmascript file had an error
+[0m [90m  5 |[39m [36mimport[39m { redirect } [36mfrom[39m [32m"next/navigation"[39m[33m;[39m
+ [90m  6 |[39m
+[31m[1m>[22m[39m[90m  7 |[39m [36mconst[39m [33mMainContent[39m [33m=[39m dynamic(
+ [90m    |[39m                     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+[31m[1m>[22m[39m[90m  8 |[39m   () [33m=>[39m [36mimport[39m([32m"./main-content"[39m)[33m.[39mthen((m) [33m=>[39m m[33m.[39m[33mMainContent[39m)[33m,[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+[31m[1m>[22m[39m[90m  9 |[39m   { ssr[33m:[39m [36mfalse[39m }
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+[31m[1m>[22m[39m[90m 10 |[39m )[33m;[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 11 |[39m
+ [90m 12 |[39m [36mexport[39m [36mdefault[39m [36masync[39m [36mfunction[39m [33mHome[39m() {
+ [90m 13 |[39m   [36mconst[39m user [33m=[39m [36mawait[39m getUser()[33m;[39m[0m
+
+`ssr: false` is not allowed with `next/dynamic` in Server Components. Please move it into a Client Component.
+
+
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 4.1s
+ GET / 500 in 4859ms
+ GET /favicon.ico 500 in 223ms
+ ✓ Compiled in 436ms
+ ✓ Compiled / in 346ms
+ ⨯ ReferenceError: MainContent is not defined
+    at Home (src/app/page.tsx:29:11)
+  27 |
+  28 |   // For anonymous users, show the main content without a project
+> 29 |   return <MainContent user={user} />;
+     |           ^
+  30 | }
+  31 | {
+  digest: '143049391'
+}
+ GET / 500 in 1326ms
+ GET /favicon.ico 200 in 514ms
+ GET /favicon.ico?favicon.0b3bf435.ico 200 in 573ms
+ ✓ Compiled in 819ms
+ ✓ Compiled / in 76ms
+ GET / 200 in 1382ms
+ GET /favicon.ico?favicon.0b3bf435.ico 200 in 652ms
+ GET / 200 in 479ms
+ GET / 200 in 315ms
+ GET /favicon.ico?favicon.0b3bf435.ico 200 in 502ms
+ ○ Compiling /api/chat ...
+ ✓ Compiled /api/chat in 1409ms
+No ANTHROPIC_API_KEY found, using mock provider
+ POST /api/chat 200 in 14997ms
+ ✓ Compiled in 478ms
+ GET / 200 in 569ms
+ GET /favicon.ico?favicon.0b3bf435.ico 200 in 557ms
+ GET / 200 in 501ms
+No ANTHROPIC_API_KEY found, using mock provider
+ POST /api/chat 200 in 14249ms
+ ✓ Compiled in 444ms
+ ✓ Compiled in 162ms
+ GET / 200 in 424ms
+No ANTHROPIC_API_KEY found, using mock provider
+ POST /api/chat 200 in 14043ms
+ ✓ Compiled in 467ms
